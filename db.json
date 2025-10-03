@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "68de29077982ee6bbadfbc90",
+    "title": "Il nome della rosa",
+    "author": "Umberto Eco",
+    "year": 1980,
+    "genre": "Storico"
+  },
+  {
+    "_id": "68de29077982ee6bbadfbc92",
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "genre": "Distopico"
+  },
+  {
+    "_id": "68de29077982ee6bbadfbc93",
+    "title": "Il signore degli anelli",
+    "author": "J.R.R. Tolkien",
+    "year": 1954,
+    "genre": "Fantasy"
+  },
+  {
+    "_id": "68de29077982ee6bbadfbc94",
+    "title": "Orgoglio e pregiudizio",
+    "author": "Jane Austen",
+    "year": 1813,
+    "genre": "Romanzo"
+  }
+]
