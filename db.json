@@ -1,4 +1,6 @@
-[
+{
+"books": [
+  
   {
     "_id": "68de29077982ee6bbadfbc90",
     "title": "Il nome della rosa",
@@ -27,4 +29,7 @@
     "year": 1813,
     "genre": "Romanzo"
   }
+
 ]
+
+}
